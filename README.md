@@ -36,8 +36,8 @@ docker run -d -p 8001:80 -v shorturl_data:/app/data --name shorturl shorturl-ser
 ## Запуск образов с Docker Hub
 
 ```bash
-docker run -d -p 8000:80 -v todo_data:/app/data <ваш_логин_hub>/todo-service:latest
-docker run -d -p 8001:80 -v shorturl_data:/app/data <ваш_логин_hub>/shorturl-service:latest
+docker run -d -p 8000:80 -v todo_data:/app/data soraychik/todo-service:latest
+docker run -d -p 8001:80 -v shorturl_data:/app/data soraychik/shorturl-service:latest
 ```
 
 ## Локальный запуск без Docker
